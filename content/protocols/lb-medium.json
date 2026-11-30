@@ -13,7 +13,7 @@
     { "level": "caution", "text": "抗生素加入時培養基太燙會失去活性，倒出來的培養盤就沒有篩選效果。" },
     { "level": "info", "text": "倒盤在酒精燈旁或無菌操作台內進行，培養盤底部寫上抗生素名稱與日期。" }
   ],
-  "equipment": ["電子天平", "1 L 或 2 L 可高壓滅菌的玻璃瓶", "磁石攪拌器與攪拌子", "高壓滅菌釜", "55 °C 水浴槽", "無菌培養皿（90 mm）", "耐熱手套"],
+  "equipment": ["電子天平", "1 L 或 2 L 可高壓滅菌的玻璃瓶", "磁石攪拌器與攪拌子", "高壓滅菌釜", "55 °C 水浴槽", "無菌培養皿（90–100 mm）", "耐熱手套"],
   "reagents": {
     "scale": { "label": "配製體積", "unit": "mL", "base": 1000, "default": 500, "excess": 0, "min": 100, "max": 2000, "step": 100, "show_total": false },
     "items": [
@@ -32,7 +32,7 @@
     { "text": "液態培養基放涼後鎖緊瓶蓋，室溫保存；使用前才加抗生素。", "time": "", "tip": "" },
     { "text": "做培養盤時，把滅菌後的培養基放在 55 °C 水浴降溫。", "time": "約 30 分鐘", "tip": "手可以握住瓶身約 10 秒的溫度。" },
     { "text": "加入抗生素，輕輕旋轉瓶子混勻，避免產生氣泡。", "time": "", "tip": "" },
-    { "text": "每個 90 mm 培養皿倒入約 20–25 mL，蓋上蓋子，室溫靜置至凝固。", "time": "約 30 分鐘", "tip": "表面有氣泡可以用酒精燈火焰快速掃過。" },
+    { "text": "每個 100 mm 培養皿倒入約 25 mL，蓋上蓋子，室溫靜置至凝固。", "time": "約 30 分鐘", "tip": "90 mm 培養皿可稍微少倒一些。表面有氣泡可以用酒精燈火焰快速掃過。" },
     { "text": "凝固後倒置，裝回袋子並標示抗生素與日期，放 4 °C 保存。", "time": "", "tip": "" }
   ],
   "senior_tip": "抗生素最常加錯的時機就是太燙的時候，水浴先開好，不要拿剛出滅菌釜的瓶子直接加。培養盤一定要寫抗生素名稱，冰箱裡一疊沒標示的盤子沒有人敢用。",
@@ -43,7 +43,8 @@
   ],
   "related": ["heat-shock-transformation"],
   "references": [
-    { "text": "Sambrook J, Russell DW. Molecular Cloning: A Laboratory Manual, 3rd ed. Cold Spring Harbor Laboratory Press, 2001. Appendix 2（LB medium 配方）", "url": "" }
+    { "text": "Cold Spring Harbor Protocols (2014). LB 固態培養基配方（10 g tryptone、5 g yeast extract、10 g NaCl、15 g agar，補水至 1 L）", "url": "https://cshprotocols.cshlp.org/content/2014/3/pdb.rec081281" },
+    { "text": "Cold Spring Harbor Protocols (2009). LB 培養盤（100 mm 培養皿每盤約 25 mL）", "url": "https://cshprotocols.cshlp.org/content/2009/3/pdb.rec11683" }
   ],
   "updated": "2026-11-30"
 }

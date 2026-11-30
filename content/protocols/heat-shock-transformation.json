@@ -42,7 +42,7 @@
   ],
   "related": ["lb-medium"],
   "references": [
-    { "text": "New England Biolabs. High Efficiency Transformation Protocol（NEB 5-alpha Competent E. coli, C2987）", "url": "" }
+    { "text": "New England Biolabs. High Efficiency Transformation Protocol（NEB 5-alpha Competent E. coli, C2987H/C2987I）", "url": "https://www.neb.com/en-us/protocols/high-efficiency-transformation-protocol-c2987" }
   ],
   "updated": "2026-11-30"
 }

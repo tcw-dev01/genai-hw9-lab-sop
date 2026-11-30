@@ -37,7 +37,7 @@
   ],
   "related": ["tae-50x"],
   "references": [
-    { "text": "Sambrook J, Russell DW. Molecular Cloning: A Laboratory Manual, 3rd ed. Cold Spring Harbor Laboratory Press, 2001. Appendix 1（EDTA 0.5 M, pH 8.0 配方）", "url": "" }
+    { "text": "Cold Spring Harbor Protocols (2006). EDTA (0.5 M, pH 8.0)（186.1 g Na₂EDTA·2H₂O、800 mL 水、約 20 g NaOH 顆粒、高壓滅菌）", "url": "https://cshprotocols.cshlp.org/content/2006/1/pdb.rec8030" }
   ],
   "updated": "2026-11-30"
 }
