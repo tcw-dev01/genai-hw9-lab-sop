@@ -1,0 +1,44 @@
+{
+  "id": "tae-50x",
+  "title": "50X TAE 電泳緩衝液配製與稀釋",
+  "category": "buffer",
+  "level": 1,
+  "time": "約 30 分鐘（不含 EDTA 母液）",
+  "summary": "洋菜膠電泳最常用的緩衝液。先配 50X 濃縮液保存，要用時再稀釋成 1X。",
+  "tags": ["TAE", "電泳", "Tris", "醋酸", "稀釋"],
+  "purpose": "配製 50X TAE 濃縮液，並稀釋成 1X TAE，用來製作洋菜膠與當作電泳槽的緩衝液。",
+  "principle": "TAE 由 Tris（維持 pH）、醋酸（提供導電離子並中和 Tris）和 EDTA（螯合二價離子、抑制 DNase）組成。1X TAE 的組成是 40 mM Tris、20 mM 醋酸、1 mM EDTA；50X 就是把濃度提高 50 倍方便保存。",
+  "safety": [
+    { "level": "danger", "text": "冰醋酸（glacial acetic acid）具腐蝕性且氣味刺激，必須在抽氣櫃中操作，戴手套與護目鏡。" },
+    { "level": "caution", "text": "量取冰醋酸用玻璃量筒，不要用一般塑膠量筒。" }
+  ],
+  "equipment": ["電子天平", "1 L 燒杯", "磁石攪拌器與攪拌子", "玻璃量筒（100 mL、1 L）", "抽氣櫃", "1 L 試劑瓶"],
+  "reagents": {
+    "scale": { "label": "配製體積", "unit": "mL", "base": 1000, "default": 1000, "excess": 0, "min": 100, "max": 2000, "step": 100, "show_total": false },
+    "items": [
+      { "name": "Tris base（MW 121.14）", "stock": "固體", "final": "2 M", "amount": 242, "unit": "g", "mode": "add", "note": "" },
+      { "name": "冰醋酸", "stock": "約 17.4 M", "final": "約 1 M", "amount": 57.1, "unit": "mL", "mode": "add", "note": "抽氣櫃中操作" },
+      { "name": "0.5 M EDTA（pH 8.0）", "stock": "0.5 M", "final": "50 mM", "amount": 100, "unit": "mL", "mode": "add", "note": "見 EDTA 母液 SOP" },
+      { "name": "ddH₂O", "stock": "", "final": "", "amount": 1000, "unit": "mL", "mode": "to", "note": "最後補足體積" }
+    ]
+  },
+  "steps": [
+    { "text": "秤取 242 g Tris base，放入燒杯，加入約 700 mL ddH₂O，攪拌至完全溶解。", "time": "10–15 分鐘", "tip": "用量會隨上方配製體積換算。" },
+    { "text": "在抽氣櫃中量取 57.1 mL 冰醋酸，慢慢加入燒杯。", "time": "", "tip": "" },
+    { "text": "加入 100 mL 0.5 M EDTA（pH 8.0）。", "time": "", "tip": "" },
+    { "text": "倒入量筒，用 ddH₂O 補至 1000 mL，倒回瓶中混勻。", "time": "", "tip": "50X TAE 一般不需要另外調 pH。" },
+    { "text": "瓶身貼標籤（名稱、濃度、日期、配製人），室溫保存。", "time": "", "tip": "" },
+    { "text": "要用時稀釋成 1X：取 20 mL 50X TAE，加 ddH₂O 至 1000 mL。", "time": "", "tip": "其他體積用 C₁V₁ = C₂V₂：需要的 50X 體積 = 目標體積 ÷ 50。" }
+  ],
+  "senior_tip": "50X TAE 放在冷氣房久了可能會析出白色結晶，搖一搖、稍微溫一下溶回去就好，不用整瓶倒掉。電泳槽裡的 1X TAE 用過幾次就換新的，帶子糊掉常常是它害的。",
+  "troubleshooting": [
+    { "problem": "50X 瓶底有白色沉澱", "cause": "低溫下溶質析出", "fix": "放在溫水中搖晃至完全溶解再使用。" },
+    { "problem": "電泳帶模糊、跑得特別慢", "cause": "1X TAE 重複使用太多次，或稀釋倍數算錯", "fix": "換新的 1X TAE；確認膠和電泳槽用的是同一批 1X 緩衝液。" },
+    { "problem": "Tris 溶得很慢", "cause": "水量太少或沒有攪拌", "fix": "先用約 70% 的水量並持續攪拌，溶解後再加醋酸與 EDTA。" }
+  ],
+  "related": ["edta-0-5m", "agarose-gel"],
+  "references": [
+    { "text": "Sambrook J, Russell DW. Molecular Cloning: A Laboratory Manual, 3rd ed. Cold Spring Harbor Laboratory Press, 2001. Appendix 1（TAE 50X 配方）", "url": "" }
+  ],
+  "updated": "2026-11-30"
+}

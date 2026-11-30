@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿哲學長的實驗室手冊</title>
+<meta name="description" content="生科系大學部常用實驗 SOP。一個實驗一頁，格式都一樣；試劑用量輸入份數就會自動換算。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.8 1.8 0 0 0 6.2 21h11.6a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.2 15h9.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>阿哲學長的實驗室手冊</span></a>
+    <nav class="topnav" aria-label="主要導覽"><a href="index.html" aria-current="page">全部 SOP</a><a href="contribute.html">如何新增 SOP</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<section class="hero">
+  <p class="eyebrow">生科系大學部 · 實驗 SOP</p>
+  <h1>阿哲學長的實驗室手冊</h1>
+  <p class="lead">生科系大學部常用實驗 SOP。一個實驗一頁，格式都一樣；試劑用量輸入份數就會自動換算。</p>
+</section>
+<section class="toolbar" aria-label="搜尋與篩選">
+  <label class="search">
+    <span class="sr-only">搜尋 SOP</span>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="搜尋實驗、試劑或關鍵字，例如 EDTA、電泳" autocomplete="off">
+  </label>
+  <div class="filters" role="group" aria-label="分類"><button class="filter" data-filter="all" aria-pressed="true">全部 <span>6</span></button><button class="filter cat-buffer" data-filter="buffer" aria-pressed="false" title="緩衝液、母液、儲存液的配方與配製流程">溶液配製 <span>3</span></button><button class="filter cat-molecular" data-filter="molecular" aria-pressed="false" title="DNA 擴增、電泳等核酸操作">分子生物 <span>2</span></button><button class="filter cat-micro" data-filter="micro" aria-pressed="false" title="大腸桿菌培養、轉形等微生物操作">微生物 <span>1</span></button></div>
+</section>
+<section class="grid" id="cards" aria-live="polite">
+<article class="card" data-category="buffer" data-search="0.5 m edta（ph 8.0）母液配製 配 tae、te 等緩衝液都會用到的 edta 母液。重點是 edta 要把 ph 調到 8.0 附近才會溶解。 edta 母液 ph naoh 溶液配製">
+  <div class="card-top"><span class="chip cat-buffer">溶液配製</span><span class="badge badge-danger"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>危險</span></div>
+  <h3><a href="protocols/edta-0-5m.html">0.5 M EDTA（pH 8.0）母液配製</a></h3>
+  <p>配 TAE、TE 等緩衝液都會用到的 EDTA 母液。重點是 EDTA 要把 pH 調到 8.0 附近才會溶解。</p>
+  <div class="card-meta"><span class="level" title="難度 1：入門" aria-label="難度 1／3"><span class="dot on"></span><span class="dot"></span><span class="dot"></span></span><span>約 1 小時（含調 pH）</span></div>
+</article>
+<article class="card" data-category="buffer" data-search="lb 培養基與抗生素培養盤配製 培養大腸桿菌最常用的培養基。抗生素一定要等培養基放涼到約 55 °c 才加。 lb 培養基 agar ampicillin 培養盤 溶液配製">
+  <div class="card-top"><span class="chip cat-buffer">溶液配製</span><span class="badge badge-danger"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>危險</span></div>
+  <h3><a href="protocols/lb-medium.html">LB 培養基與抗生素培養盤配製</a></h3>
+  <p>培養大腸桿菌最常用的培養基。抗生素一定要等培養基放涼到約 55 °C 才加。</p>
+  <div class="card-meta"><span class="level" title="難度 1：入門" aria-label="難度 1／3"><span class="dot on"></span><span class="dot"></span><span class="dot"></span></span><span>配製 30 分鐘＋滅菌與放涼約 1.5 小時</span></div>
+</article>
+<article class="card" data-category="buffer" data-search="50x tae 電泳緩衝液配製與稀釋 洋菜膠電泳最常用的緩衝液。先配 50x 濃縮液保存，要用時再稀釋成 1x。 tae 電泳 tris 醋酸 稀釋 溶液配製">
+  <div class="card-top"><span class="chip cat-buffer">溶液配製</span><span class="badge badge-danger"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>危險</span></div>
+  <h3><a href="protocols/tae-50x.html">50X TAE 電泳緩衝液配製與稀釋</a></h3>
+  <p>洋菜膠電泳最常用的緩衝液。先配 50X 濃縮液保存，要用時再稀釋成 1X。</p>
+  <div class="card-meta"><span class="level" title="難度 1：入門" aria-label="難度 1／3"><span class="dot on"></span><span class="dot"></span><span class="dot"></span></span><span>約 30 分鐘（不含 EDTA 母液）</span></div>
+</article>
+<article class="card" data-category="molecular" data-search="洋菜膠電泳（1% agarose gel） 依照 dna 片段大小把它們分開，用來確認 pcr 產物或酶切結果。dna 帶負電，會往正極（紅色）跑。 電泳 agarose sybr safe dna ladder loading dye 分子生物">
+  <div class="card-top"><span class="chip cat-molecular">分子生物</span><span class="badge badge-danger"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>危險</span></div>
+  <h3><a href="protocols/agarose-gel.html">洋菜膠電泳（1% agarose gel）</a></h3>
+  <p>依照 DNA 片段大小把它們分開，用來確認 PCR 產物或酶切結果。DNA 帶負電，會往正極（紅色）跑。</p>
+  <div class="card-meta"><span class="level" title="難度 1：入門" aria-label="難度 1／3"><span class="dot on"></span><span class="dot"></span><span class="dot"></span></span><span>製膠 40 分鐘＋電泳約 1 小時</span></div>
+</article>
+<article class="card" data-category="molecular" data-search="pcr：用 taq 聚合酶擴增 dna 用一對引子把目標 dna 片段放大。先算好 master mix 一次配，再分裝到每一管。 pcr taq master mix 引子 dntp 分子生物">
+  <div class="card-top"><span class="chip cat-molecular">分子生物</span><span class="badge badge-caution"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>注意</span></div>
+  <h3><a href="protocols/pcr-taq.html">PCR：用 Taq 聚合酶擴增 DNA</a></h3>
+  <p>用一對引子把目標 DNA 片段放大。先算好 master mix 一次配，再分裝到每一管。</p>
+  <div class="card-meta"><span class="level" title="難度 2：需要練習" aria-label="難度 2／3"><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span><span>配製 20 分鐘＋反應約 1.5–2 小時</span></div>
+</article>
+<article class="card" data-category="micro" data-search="大腸桿菌熱休克轉形 把質體送進勝任細胞（competent cells），再用含抗生素的培養盤挑出成功轉形的菌落。 轉形 transformation competent cells soc 抗生素 微生物">
+  <div class="card-top"><span class="chip cat-micro">微生物</span><span class="badge badge-caution"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>注意</span></div>
+  <h3><a href="protocols/heat-shock-transformation.html">大腸桿菌熱休克轉形</a></h3>
+  <p>把質體送進勝任細胞（competent cells），再用含抗生素的培養盤挑出成功轉形的菌落。</p>
+  <div class="card-meta"><span class="level" title="難度 2：需要練習" aria-label="難度 2／3"><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span><span>約 2 小時＋隔夜培養</span></div>
+</article>
+</section>
+<p class="empty" id="empty" hidden>找不到符合的 SOP。換個關鍵字，或到「如何新增 SOP」看看怎麼加一頁。</p>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p>阿哲學長的實驗室手冊・內容依實驗室常見做法整理，實際操作請以所屬實驗室規定與試劑說明書為準。</p>
+    <p><a href="https://github.com/tcw-dev01/genai-hw9-lab-sop">GitHub 原始碼</a>・本站由 <code>tools/build.py</code> 依 <code>content/</code> 產生</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

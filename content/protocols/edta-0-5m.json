@@ -1,0 +1,43 @@
+{
+  "id": "edta-0-5m",
+  "title": "0.5 M EDTA（pH 8.0）母液配製",
+  "category": "buffer",
+  "level": 1,
+  "time": "約 1 小時（含調 pH）",
+  "summary": "配 TAE、TE 等緩衝液都會用到的 EDTA 母液。重點是 EDTA 要把 pH 調到 8.0 附近才會溶解。",
+  "tags": ["EDTA", "母液", "pH", "NaOH"],
+  "purpose": "配製 0.5 M、pH 8.0 的 EDTA 母液，之後配 50X TAE、TE buffer 時直接取用。",
+  "principle": "EDTA 會螯合 Mg²⁺ 等二價金屬離子，而 DNase 需要 Mg²⁺ 才能作用，所以緩衝液裡加 EDTA 可以保護 DNA。EDTA 二鈉鹽在中性以下溶解度很低，要用 NaOH 把 pH 提高到約 8.0 才會完全溶解。",
+  "safety": [
+    { "level": "danger", "text": "NaOH 具腐蝕性，溶解時會放熱。戴手套與護目鏡，NaOH 顆粒不要用手拿。" },
+    { "level": "info", "text": "配好的溶液要高壓滅菌，滅菌後瓶蓋先轉鬆再放涼，避免瓶內負壓。" }
+  ],
+  "equipment": ["電子天平", "1 L 燒杯", "磁石攪拌器與攪拌子", "pH 計", "1 L 量筒", "可高壓滅菌的 1 L 試劑瓶"],
+  "reagents": {
+    "scale": { "label": "配製體積", "unit": "mL", "base": 1000, "default": 1000, "excess": 0, "min": 50, "max": 2000, "step": 50, "show_total": false },
+    "items": [
+      { "name": "Na₂EDTA·2H₂O（MW 372.24）", "stock": "固體", "final": "0.5 M", "amount": 186.1, "unit": "g", "mode": "add", "note": "" },
+      { "name": "NaOH 顆粒", "stock": "固體", "final": "pH 8.0", "amount": 20, "unit": "g", "mode": "add", "note": "約略用量，實際以 pH 計為準" },
+      { "name": "ddH₂O", "stock": "", "final": "", "amount": 1000, "unit": "mL", "mode": "to", "note": "先加約 80% 體積，調完 pH 再補足" }
+    ]
+  },
+  "steps": [
+    { "text": "秤取 186.1 g Na₂EDTA·2H₂O，放入燒杯。", "time": "", "tip": "用量會隨上方配製體積換算。" },
+    { "text": "加入約 800 mL ddH₂O，放入攪拌子，開磁石攪拌器用力攪拌。", "time": "", "tip": "這時溶液會是混濁的，EDTA 還沒溶是正常的。" },
+    { "text": "一邊攪拌，一邊分次加入 NaOH 顆粒，用 pH 計監測，調到 pH 8.0。", "time": "30–40 分鐘", "tip": "接近 pH 8.0 時改用 10 N NaOH 溶液慢慢滴，比較不會超過。" },
+    { "text": "確認 EDTA 完全溶解、溶液變澄清後，倒入量筒，用 ddH₂O 補至 1000 mL。", "time": "", "tip": "" },
+    { "text": "分裝到試劑瓶，高壓滅菌。", "time": "約 20 分鐘", "tip": "" },
+    { "text": "瓶身貼標籤（名稱、濃度、pH、日期、配製人），室溫保存。", "time": "", "tip": "" }
+  ],
+  "senior_tip": "EDTA 一直不溶，不是你秤錯，是 pH 還沒到 8。耐心分次加 NaOH，不要一次倒一大把，衝過頭還要再用 HCl 調回來。",
+  "troubleshooting": [
+    { "problem": "EDTA 攪很久還是不溶", "cause": "pH 還沒到 8.0", "fix": "繼續慢慢加 NaOH，pH 到 8.0 附近就會溶解。" },
+    { "problem": "pH 超過 8.0", "cause": "NaOH 加太快", "fix": "用稀 HCl 慢慢調回；下次接近終點時改用 NaOH 溶液滴定。" },
+    { "problem": "NaOH 用量和配方差很多", "cause": "用到 EDTA 游離酸（free acid），不是二鈉鹽", "fix": "確認藥品標籤是 disodium salt dihydrate；游離酸需要的 NaOH 較多，分子量也不同。" }
+  ],
+  "related": ["tae-50x"],
+  "references": [
+    { "text": "Sambrook J, Russell DW. Molecular Cloning: A Laboratory Manual, 3rd ed. Cold Spring Harbor Laboratory Press, 2001. Appendix 1（EDTA 0.5 M, pH 8.0 配方）", "url": "" }
+  ],
+  "updated": "2026-11-30"
+}

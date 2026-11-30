@@ -1,0 +1,50 @@
+{
+  "id": "agarose-gel",
+  "title": "洋菜膠電泳（1% agarose gel）",
+  "category": "molecular",
+  "level": 1,
+  "time": "製膠 40 分鐘＋電泳約 1 小時",
+  "summary": "依照 DNA 片段大小把它們分開，用來確認 PCR 產物或酶切結果。DNA 帶負電，會往正極（紅色）跑。",
+  "tags": ["電泳", "agarose", "SYBR Safe", "DNA ladder", "loading dye"],
+  "purpose": "製作 50 mL 的 1% 洋菜膠，電泳分離 DNA 片段，並在藍光或 UV 下觀察結果。",
+  "principle": "洋菜膠凝固後形成網狀孔隙。DNA 的磷酸骨架帶負電，通電後往正極移動；片段越小，穿過孔隙越快、跑得越遠。和已知大小的 DNA ladder 比較，就能估計片段大小。",
+  "safety": [
+    { "level": "danger", "text": "UV 燈會傷害眼睛與皮膚。用 UV 觀察時一定要戴防 UV 面罩或護目鏡，並遮住手臂皮膚。" },
+    { "level": "caution", "text": "微波加熱的洋菜膠液可能突沸。戴耐熱手套拿瓶子，瓶口不要對著人。" },
+    { "level": "caution", "text": "電泳槽通電後有高電壓，要先關掉電源供應器才能打開蓋子或碰緩衝液。" },
+    { "level": "info", "text": "SYBR Safe 毒性比溴化乙錠（EtBr）低，但仍是 DNA 染劑，操作時戴手套。" }
+  ],
+  "equipment": ["錐形瓶（125–250 mL）", "微波爐", "耐熱手套", "鑄膠台與齒梳", "水平電泳槽", "電源供應器", "微量吸管", "藍光或 UV 觀察裝置"],
+  "reagents": {
+    "scale": { "label": "膠體積", "unit": "mL", "base": 50, "default": 50, "excess": 0, "min": 25, "max": 200, "step": 25, "show_total": false },
+    "items": [
+      { "name": "Agarose", "stock": "粉末", "final": "1%（w/v）", "amount": 0.5, "unit": "g", "mode": "add", "note": "" },
+      { "name": "1X TAE", "stock": "1X", "final": "1X", "amount": 50, "unit": "mL", "mode": "add", "note": "見 TAE SOP" },
+      { "name": "SYBR Safe DNA Gel Stain", "stock": "10,000X", "final": "1X", "amount": 5, "unit": "µL", "mode": "add", "note": "膠液放涼後才加" }
+    ]
+  },
+  "steps": [
+    { "text": "秤取 0.5 g agarose 放入錐形瓶，加入 50 mL 1X TAE。", "time": "", "tip": "錐形瓶容量至少是膠液的 2–3 倍，比較不會溢出。" },
+    { "text": "微波加熱 1–3 分鐘，每 30 秒拿出來搖晃，直到完全溶解、看不到透明小顆粒。", "time": "1–3 分鐘", "tip": "" },
+    { "text": "放涼至約 50 °C（手可以握住瓶身的溫度）。", "time": "約 5 分鐘", "tip": "太燙就加染劑或倒膠，鑄膠台可能變形。" },
+    { "text": "加入 5 µL SYBR Safe，輕輕搖勻，避免產生氣泡。", "time": "", "tip": "" },
+    { "text": "倒入已放好齒梳的鑄膠台，用 tip 把氣泡推到邊緣，室溫靜置至凝固。", "time": "20–30 分鐘", "tip": "凝固後膠會從透明變成略為不透明。" },
+    { "text": "垂直拔出齒梳，把膠放進電泳槽，孔洞放在負極（黑色）那一端，加 1X TAE 蓋過膠面。", "time": "", "tip": "" },
+    { "text": "樣品與 6X loading dye 以 5:1 混合；第一個孔加 DNA ladder。", "time": "", "tip": "例如 5 µL 樣品加 1 µL 6X loading dye。" },
+    { "text": "吸管尖端伸進孔洞上緣，慢慢把樣品打進孔裡，不要戳破孔底。", "time": "", "tip": "" },
+    { "text": "蓋上蓋子，黑接黑、紅接紅，以 80–150 V 電泳。", "time": "約 1–1.5 小時", "tip": "看到電極冒小氣泡、染劑往紅色端移動，才代表方向正確。" },
+    { "text": "染劑跑到膠長度約 75–80% 時關電源，取出膠在藍光或 UV 下觀察並拍照。", "time": "", "tip": "" }
+  ],
+  "senior_tip": "倒膠前先確認鑄膠台有夾緊、齒梳有放，漏膠一次你就會記得了。記口訣「Run to red」：DNA 往紅色跑，接反了樣品會從膠的上面跑出去。",
+  "troubleshooting": [
+    { "problem": "樣品浮出孔洞", "cause": "沒有加 loading dye，或孔底被戳破", "fix": "確認樣品有混 loading dye；打樣品時 tip 不要伸太深。" },
+    { "problem": "帶子糊成一片（smear）", "cause": "DNA 量太多、DNA 降解，或電壓太高", "fix": "減少上樣量、降低電壓，並換新的緩衝液。" },
+    { "problem": "完全看不到帶，連 ladder 也沒有", "cause": "忘記加染劑，或電極接反", "fix": "檢查有沒有加 SYBR Safe、電極顏色有沒有對應。" }
+  ],
+  "related": ["tae-50x", "pcr-taq"],
+  "references": [
+    { "text": "Addgene. Agarose Gel Electrophoresis 操作說明", "url": "https://www.addgene.org/protocols/gel-electrophoresis/" },
+    { "text": "Thermo Fisher Scientific. SYBR Safe DNA Gel Stain 使用說明（10,000X 稀釋成 1X）", "url": "" }
+  ],
+  "updated": "2026-11-30"
+}

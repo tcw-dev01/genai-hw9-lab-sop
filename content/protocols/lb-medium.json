@@ -1,0 +1,49 @@
+{
+  "id": "lb-medium",
+  "title": "LB 培養基與抗生素培養盤配製",
+  "category": "buffer",
+  "level": 1,
+  "time": "配製 30 分鐘＋滅菌與放涼約 1.5 小時",
+  "summary": "培養大腸桿菌最常用的培養基。抗生素一定要等培養基放涼到約 55 °C 才加。",
+  "tags": ["LB", "培養基", "agar", "ampicillin", "培養盤"],
+  "purpose": "配製 LB（Miller）液態培養基，或加入洋菜做成含抗生素的 LB 培養盤，供大腸桿菌培養與轉形篩選使用。",
+  "principle": "Tryptone 和 yeast extract 提供胺基酸、維生素等養分，NaCl 維持滲透壓。加入 1.5% agar 冷卻後會凝固成固態培養盤。抗生素遇高溫會分解，所以要在滅菌後、培養基降溫到約 55 °C 時才加。",
+  "safety": [
+    { "level": "danger", "text": "高壓滅菌後的培養基溫度超過 100 °C，瓶蓋要先轉鬆再滅菌，取出時戴耐熱手套，不要立刻搖晃。" },
+    { "level": "caution", "text": "抗生素加入時培養基太燙會失去活性，倒出來的培養盤就沒有篩選效果。" },
+    { "level": "info", "text": "倒盤在酒精燈旁或無菌操作台內進行，培養盤底部寫上抗生素名稱與日期。" }
+  ],
+  "equipment": ["電子天平", "1 L 或 2 L 可高壓滅菌的玻璃瓶", "磁石攪拌器與攪拌子", "高壓滅菌釜", "55 °C 水浴槽", "無菌培養皿（90 mm）", "耐熱手套"],
+  "reagents": {
+    "scale": { "label": "配製體積", "unit": "mL", "base": 1000, "default": 500, "excess": 0, "min": 100, "max": 2000, "step": 100, "show_total": false },
+    "items": [
+      { "name": "Tryptone", "stock": "粉末", "final": "1%（w/v）", "amount": 10, "unit": "g", "mode": "add", "note": "" },
+      { "name": "Yeast extract", "stock": "粉末", "final": "0.5%（w/v）", "amount": 5, "unit": "g", "mode": "add", "note": "" },
+      { "name": "NaCl", "stock": "固體", "final": "1%（w/v）", "amount": 10, "unit": "g", "mode": "add", "note": "Miller 配方" },
+      { "name": "Agar", "stock": "粉末", "final": "1.5%（w/v）", "amount": 15, "unit": "g", "mode": "add", "note": "只有做培養盤才加；液態培養基不加" },
+      { "name": "Ampicillin 母液", "stock": "100 mg/mL（1000X）", "final": "100 µg/mL", "amount": 1, "unit": "mL", "mode": "add", "note": "滅菌後、降溫到約 55 °C 才加；依質體換成對應抗生素" },
+      { "name": "ddH₂O", "stock": "", "final": "", "amount": 1000, "unit": "mL", "mode": "to", "note": "" }
+    ]
+  },
+  "steps": [
+    { "text": "依上方換算秤取 tryptone、yeast extract、NaCl，放入玻璃瓶。", "time": "", "tip": "做培養盤時一起秤 agar。" },
+    { "text": "加入約 80% 體積的 ddH₂O，攪拌至粉末溶解，再補水至目標體積。", "time": "10 分鐘", "tip": "agar 在室溫不會溶，看起來混濁是正常的。" },
+    { "text": "瓶蓋轉鬆、貼上滅菌膠帶，放入高壓滅菌釜，121 °C 滅菌 20 分鐘。", "time": "約 1 小時（含升降溫）", "tip": "" },
+    { "text": "液態培養基放涼後鎖緊瓶蓋，室溫保存；使用前才加抗生素。", "time": "", "tip": "" },
+    { "text": "做培養盤時，把滅菌後的培養基放在 55 °C 水浴降溫。", "time": "約 30 分鐘", "tip": "手可以握住瓶身約 10 秒的溫度。" },
+    { "text": "加入抗生素，輕輕旋轉瓶子混勻，避免產生氣泡。", "time": "", "tip": "" },
+    { "text": "每個 90 mm 培養皿倒入約 20–25 mL，蓋上蓋子，室溫靜置至凝固。", "time": "約 30 分鐘", "tip": "表面有氣泡可以用酒精燈火焰快速掃過。" },
+    { "text": "凝固後倒置，裝回袋子並標示抗生素與日期，放 4 °C 保存。", "time": "", "tip": "" }
+  ],
+  "senior_tip": "抗生素最常加錯的時機就是太燙的時候，水浴先開好，不要拿剛出滅菌釜的瓶子直接加。培養盤一定要寫抗生素名稱，冰箱裡一疊沒標示的盤子沒有人敢用。",
+  "troubleshooting": [
+    { "problem": "轉形後長滿整片菌", "cause": "抗生素加入時培養基太燙而失效，或忘記加", "fix": "確認降溫到約 55 °C 才加抗生素，並在培養盤上標示。" },
+    { "problem": "培養盤凝固不完全", "cause": "agar 量不夠或沒有完全溶解", "fix": "確認 agar 用量；滅菌前搖勻，滅菌後確認溶液澄清。" },
+    { "problem": "培養盤表面有很多水珠", "cause": "倒盤時培養基太燙，蓋子上凝結水氣", "fix": "降溫後再倒；凝固後倒置存放。" }
+  ],
+  "related": ["heat-shock-transformation"],
+  "references": [
+    { "text": "Sambrook J, Russell DW. Molecular Cloning: A Laboratory Manual, 3rd ed. Cold Spring Harbor Laboratory Press, 2001. Appendix 2（LB medium 配方）", "url": "" }
+  ],
+  "updated": "2026-11-30"
+}

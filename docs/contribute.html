@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何新增 SOP｜實驗室手冊</title>
+<meta name="description" content="新增實驗 SOP 的步驟、欄位格式與寫作規則">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.8 1.8 0 0 0 6.2 21h11.6a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.2 15h9.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>阿哲學長的實驗室手冊</span></a>
+    <nav class="topnav" aria-label="主要導覽"><a href="index.html">全部 SOP</a><a href="contribute.html" aria-current="page">如何新增 SOP</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<header class="sop-head">
+  <p class="eyebrow">給人和 AI 的共同規則</p>
+  <h1>如何新增一個 SOP</h1>
+  <p class="lead">每個實驗都是 <code>content/protocols/</code> 裡的一個 JSON 檔。網頁不用手寫，跑 <code>build.py</code> 就會產生。完整規則在 repo 根目錄的 <code>CLAUDE.md</code>。</p>
+</header>
+<article class="sop prose">
+<section><h2>五個步驟</h2>
+<ol class="flow">
+  <li><strong>建立草稿</strong><code>python tools/new.py &lt;id&gt; "&lt;標題&gt;" &lt;分類&gt;</code></li>
+  <li><strong>填內容</strong>把草稿裡所有 <code>TODO</code> 換成真的內容，數字要有參考資料</li>
+  <li><strong>檢查</strong><code>python tools/check.py</code>，必須 0 FAIL</li>
+  <li><strong>產生網頁</strong><code>python tools/build.py</code>，再跑一次 check 確認 docs/ 是最新的</li>
+  <li><strong>紀錄與上傳</strong>在 <code>CHANGELOG.md</code> 加一行，commit 後 push，GitHub Pages 自動更新</li>
+</ol></section>
+<section><h2>分類</h2><ul class="plain"><li><span class="chip cat-buffer">溶液配製</span> <code>buffer</code>：緩衝液、母液、儲存液的配方與配製流程</li><li><span class="chip cat-molecular">分子生物</span> <code>molecular</code>：DNA 擴增、電泳等核酸操作</li><li><span class="chip cat-micro">微生物</span> <code>micro</code>：大腸桿菌培養、轉形等微生物操作</li></ul><p>要新增分類：在 <code>content/site.json</code> 加一筆，並在 <code>src/style.css</code> 加對應的 <code>--cat-&lt;id&gt;</code> 顏色（check.py 會檢查）。</p></section>
+<section><h2>安全等級</h2><ul class="callouts compact"><li class="callout callout-info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.8v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>提醒</strong><code>info</code></div></li><li class="callout callout-caution"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>注意</strong><code>caution</code></div></li><li class="callout callout-danger"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>危險</strong><code>danger</code></div></li></ul><p><code>danger</code> 是會受傷的事（腐蝕、高溫、UV、高壓電）；<code>caution</code> 是會讓實驗失敗或造成汙染的事；<code>info</code> 是好習慣。</p></section>
+<section><h2>欄位</h2><div class="table-wrap"><table class="schema"><thead><tr><th scope="col">欄位</th><th scope="col">型別</th><th scope="col"></th><th scope="col">說明</th></tr></thead><tbody><tr><td><code>id</code></td><td>string</td><td>必填</td><td>英文小寫 kebab-case，必須和檔名相同，例如 pcr-taq</td></tr><tr><td><code>title</code></td><td>string</td><td>必填</td><td>頁面標題：中文名稱，必要時加英文或規格，例如「洋菜膠電泳（1% agarose gel）」</td></tr><tr><td><code>category</code></td><td>string</td><td>必填</td><td>分類 id，必須是 content/site.json 的 categories 之一</td></tr><tr><td><code>level</code></td><td>int 1–3</td><td>必填</td><td>難度：1 入門、2 需要練習、3 需要學長姐陪同</td></tr><tr><td><code>time</code></td><td>string</td><td>必填</td><td>總耗時，例如「約 30 分鐘」「約 2 小時＋隔夜培養」</td></tr><tr><td><code>summary</code></td><td>string</td><td>必填</td><td>卡片上的一兩句話摘要（60 字內）</td></tr><tr><td><code>tags</code></td><td>string[]</td><td>必填</td><td>搜尋用關鍵字，1–8 個</td></tr><tr><td><code>purpose</code></td><td>string</td><td>必填</td><td>目的：這個實驗做完會得到什麼</td></tr><tr><td><code>principle</code></td><td>string</td><td>必填</td><td>原理：寫給大一新生看得懂的解釋</td></tr><tr><td><code>safety</code></td><td>object[]</td><td>必填</td><td>安全提醒 {level, text}，至少 1 條；level 為 info / caution / danger</td></tr><tr><td><code>equipment</code></td><td>string[]</td><td>必填</td><td>器材清單</td></tr><tr><td><code>reagents</code></td><td>object</td><td>必填</td><td>試劑表 {scale, items}，見下方試劑表格式</td></tr><tr><td><code>steps</code></td><td>object[]</td><td>必填</td><td>步驟 {text, time, tip}，一步一個動作，以動詞開頭</td></tr><tr><td><code>senior_tip</code></td><td>string</td><td>必填</td><td>阿哲學長提醒：口語、一到三句、講最常見的失誤</td></tr><tr><td><code>troubleshooting</code></td><td>object[]</td><td>必填</td><td>常見問題 {problem, cause, fix}，至少 2 條</td></tr><tr><td><code>related</code></td><td>string[]</td><td>必填</td><td>相關 SOP 的 id（可為空陣列），必須存在且不能是自己</td></tr><tr><td><code>references</code></td><td>object[]</td><td>必填</td><td>來源 {text, url}，至少 1 條；url 可為空字串</td></tr><tr><td><code>updated</code></td><td>YYYY-MM-DD</td><td>必填</td><td>最後更新日期</td></tr></tbody></table></div></section>
+<section><h2>試劑表格式</h2><p>網頁上的用量換算公式：本次用量 = amount × 份數 ÷ base × (1 + excess)。<code>mode: "to"</code> 不乘損耗，<code>mode: "fixed"</code> 不換算。</p><div class="table-wrap"><table class="schema"><thead><tr><th scope="col">scale 欄位</th><th scope="col">型別</th><th scope="col">說明</th></tr></thead><tbody><tr><td><code>label</code></td><td>string</td><td>換算輸入框的名稱，例如「反應數」「配製體積」</td></tr><tr><td><code>unit</code></td><td>string</td><td>份數單位，例如「管」「mL」</td></tr><tr><td><code>base</code></td><td>number</td><td>items 裡 amount 對應的份數，例如 1 管、1000 mL</td></tr><tr><td><code>default</code></td><td>number</td><td>頁面打開時預設的份數</td></tr><tr><td><code>excess</code></td><td>number</td><td>損耗比例，0.1 代表多配 10%；不需要就填 0</td></tr><tr><td><code>min</code></td><td>number</td><td>輸入下限</td></tr><tr><td><code>max</code></td><td>number</td><td>輸入上限</td></tr><tr><td><code>step</code></td><td>number</td><td>輸入間距</td></tr><tr><td><code>show_total</code></td><td>bool</td><td>是否顯示 master mix 合計（只加總 mode=add 且單位相同的項目）</td></tr></tbody></table></div><div class="table-wrap"><table class="schema"><thead><tr><th scope="col">items 欄位</th><th scope="col">型別</th><th scope="col">說明</th></tr></thead><tbody><tr><td><code>name</code></td><td>string</td><td>試劑名稱，可附分子量，例如「Tris base（MW 121.14）」</td></tr><tr><td><code>stock</code></td><td>string</td><td>原液濃度，固體寫「固體」，沒有就空字串</td></tr><tr><td><code>final</code></td><td>string</td><td>最終濃度，沒有就空字串</td></tr><tr><td><code>amount</code></td><td>number</td><td>base 份數時的用量（只寫數字）</td></tr><tr><td><code>unit</code></td><td>string</td><td>用量單位，必須是 UNITS 之一</td></tr><tr><td><code>mode</code></td><td>string</td><td>add 依份數換算／to 補至（換算後的總體積）／fixed 每份另加、不換算</td></tr><tr><td><code>note</code></td><td>string</td><td>備註，沒有就空字串</td></tr></tbody></table></div><p>可用單位：<code>µL</code>、<code>mL</code>、<code>L</code>、<code>ng</code>、<code>µg</code>、<code>mg</code>、<code>g</code>、<code>kg</code>、<code>U</code>、<code>盤</code>、<code>片</code>、<code>顆</code></p></section>
+<section><h2>寫作規則</h2>
+<ul>
+  <li>數字和單位之間空一格：<code>25 µL</code>、<code>95 °C</code>、<code>30 秒</code>。微升寫 <code>µL</code>，不要寫 uL 或 ul。</li>
+  <li>每一步只做一件事，以動詞開頭（秤取、加入、放入⋯⋯）。注意事項放 <code>tip</code>，不要塞在步驟裡。</li>
+  <li>配方數字（用量、溫度、時間）必須來自 <code>references</code> 列出的來源，不可以自己編。</li>
+  <li>學長提醒用口語，講新手最常犯的錯，不要重複步驟。</li>
+</ul></section>
+</article>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p>阿哲學長的實驗室手冊・內容依實驗室常見做法整理，實際操作請以所屬實驗室規定與試劑說明書為準。</p>
+    <p><a href="https://github.com/tcw-dev01/genai-hw9-lab-sop">GitHub 原始碼</a>・本站由 <code>tools/build.py</code> 依 <code>content/</code> 產生</p>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

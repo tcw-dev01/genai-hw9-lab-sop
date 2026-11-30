@@ -1,0 +1,12 @@
+{
+  "name": "阿哲學長的實驗室手冊",
+  "short_name": "實驗室手冊",
+  "tagline": "生科系大學部常用實驗 SOP。一個實驗一頁，格式都一樣；試劑用量輸入份數就會自動換算。",
+  "repo": "https://github.com/tcw-dev01/genai-hw9-lab-sop",
+  "branch": "main",
+  "categories": [
+    { "id": "buffer", "name": "溶液配製", "desc": "緩衝液、母液、儲存液的配方與配製流程" },
+    { "id": "molecular", "name": "分子生物", "desc": "DNA 擴增、電泳等核酸操作" },
+    { "id": "micro", "name": "微生物", "desc": "大腸桿菌培養、轉形等微生物操作" }
+  ]
+}

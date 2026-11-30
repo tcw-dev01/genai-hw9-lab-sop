@@ -1,0 +1,51 @@
+{
+  "id": "pcr-taq",
+  "title": "PCR：用 Taq 聚合酶擴增 DNA",
+  "category": "molecular",
+  "level": 2,
+  "time": "配製 20 分鐘＋反應約 1.5–2 小時",
+  "summary": "用一對引子把目標 DNA 片段放大。先算好 master mix 一次配，再分裝到每一管。",
+  "tags": ["PCR", "Taq", "master mix", "引子", "dNTP"],
+  "purpose": "以 Taq DNA 聚合酶擴增一段目標 DNA（25 µL 反應），產物可接著用洋菜膠電泳確認大小。",
+  "principle": "PCR 重複「變性（DNA 雙股分開）→ 黏合（引子接上模板）→ 延伸（聚合酶沿模板合成新股）」三個步驟。每一個循環目標片段理論上會加倍，約 30 個循環後就能用電泳看到。",
+  "safety": [
+    { "level": "caution", "text": "Taq 聚合酶與 dNTP 從 −20 °C 拿出後一律放在冰上操作，Taq 最後才加。" },
+    { "level": "info", "text": "每次都要做一管陰性對照（用水取代模板），才能判斷有沒有汙染。" },
+    { "level": "info", "text": "PCR 前（配反應）和 PCR 後（開產物管）的區域與微量吸管盡量分開，避免產物汙染下一次實驗。" }
+  ],
+  "equipment": ["PCR 熱循環儀", "微量吸管（P2、P20、P200）與濾芯 tip", "PCR 8 連管或 0.2 mL PCR 管", "冰盒", "迷你離心機"],
+  "reagents": {
+    "scale": { "label": "反應數", "unit": "管", "base": 1, "default": 8, "excess": 0.1, "min": 1, "max": 96, "step": 1, "show_total": true },
+    "items": [
+      { "name": "10X Standard Taq Reaction Buffer", "stock": "10X", "final": "1X", "amount": 2.5, "unit": "µL", "mode": "add", "note": "" },
+      { "name": "dNTPs", "stock": "10 mM（各）", "final": "200 µM（各）", "amount": 0.5, "unit": "µL", "mode": "add", "note": "" },
+      { "name": "Forward primer", "stock": "10 µM", "final": "0.2 µM", "amount": 0.5, "unit": "µL", "mode": "add", "note": "" },
+      { "name": "Reverse primer", "stock": "10 µM", "final": "0.2 µM", "amount": 0.5, "unit": "µL", "mode": "add", "note": "" },
+      { "name": "Taq DNA Polymerase", "stock": "5 U/µL", "final": "0.625 U／管", "amount": 0.125, "unit": "µL", "mode": "add", "note": "最後加，放冰上" },
+      { "name": "Nuclease-free water", "stock": "", "final": "", "amount": 19.875, "unit": "µL", "mode": "add", "note": "以模板 1 µL 計算；模板體積不同時要調整" },
+      { "name": "模板 DNA", "stock": "", "final": "", "amount": 1, "unit": "µL", "mode": "fixed", "note": "不加進 master mix。質體約 1 pg–1 ng；基因體 DNA 約 1 ng–1 µg" }
+    ]
+  },
+  "steps": [
+    { "text": "把 buffer、dNTPs、引子從冰箱拿出，在冰上解凍，用手指輕彈混勻後短暫離心。", "time": "10 分鐘", "tip": "Taq 不需要解凍，要用時才從 −20 °C 拿出。" },
+    { "text": "在上方輸入反應數（記得包含陰性對照），依「本次用量」欄把 master mix 配在一支 1.5 mL 微量離心管。", "time": "", "tip": "依照表格由上往下加，Taq 最後加。" },
+    { "text": "用吸管輕輕上下吸放混勻 master mix，短暫離心。", "time": "", "tip": "不要用 vortex 劇烈震盪，酵素會受損。" },
+    { "text": "每管分裝 24 µL master mix。", "time": "", "tip": "" },
+    { "text": "每管加入 1 µL 模板 DNA；陰性對照管改加 1 µL nuclease-free water。蓋緊管蓋並短暫離心。", "time": "", "tip": "" },
+    { "text": "放入熱循環儀：起始變性 95 °C 30 秒。", "time": "30 秒", "tip": "" },
+    { "text": "循環 30 次：95 °C 15–30 秒 → 45–68 °C 15–60 秒（黏合）→ 68 °C 每 kb 1 分鐘（延伸）。", "time": "約 1–1.5 小時", "tip": "黏合溫度先試引子 Tm 減 5 °C。" },
+    { "text": "最終延伸 68 °C 5 分鐘，之後維持 4–10 °C。", "time": "5 分鐘", "tip": "" },
+    { "text": "取 5 µL 產物跑洋菜膠電泳確認大小，其餘存放 −20 °C。", "time": "", "tip": "" }
+  ],
+  "senior_tip": "先算 master mix 一次配好再分裝，比一管一管加準很多，也比較不會漏加。損耗我都抓 10%，不然最後一管常常不夠。",
+  "troubleshooting": [
+    { "problem": "完全沒有產物", "cause": "黏合溫度太高、漏加試劑、模板品質不好", "fix": "先看陽性對照；把黏合溫度降低 2–5 °C 或做溫度梯度；重新確認 master mix 每一項都有加。" },
+    { "problem": "出現很多條非專一性的帶", "cause": "黏合溫度太低、模板太多或循環數太多", "fix": "提高黏合溫度、減少模板量或循環數。" },
+    { "problem": "陰性對照也有帶", "cause": "試劑或吸管被汙染", "fix": "換新分裝的試劑與濾芯 tip，PCR 前後區域分開操作。" }
+  ],
+  "related": ["agarose-gel"],
+  "references": [
+    { "text": "New England Biolabs. Taq DNA Polymerase with Standard Taq Buffer (M0273) 操作說明（25 µL 反應配方與循環條件）", "url": "https://www.neb.com/en-us/protocols/0001/01/01/taq-dna-polymerase-with-standard-taq-buffer-m0273" }
+  ],
+  "updated": "2026-11-30"
+}

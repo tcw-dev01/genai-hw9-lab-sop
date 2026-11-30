@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大腸桿菌熱休克轉形｜實驗室手冊</title>
+<meta name="description" content="把質體送進勝任細胞（competent cells），再用含抗生素的培養盤挑出成功轉形的菌落。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.8 1.8 0 0 0 6.2 21h11.6a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.2 15h9.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>阿哲學長的實驗室手冊</span></a>
+    <nav class="topnav" aria-label="主要導覽"><a href="../index.html">全部 SOP</a><a href="../contribute.html">如何新增 SOP</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="麵包屑"><a href="../index.html">全部 SOP</a><span aria-hidden="true">/</span>微生物</nav>
+<header class="sop-head">
+  <div class="card-top"><span class="chip cat-micro">微生物</span></div>
+  <h1>大腸桿菌熱休克轉形</h1>
+  <p class="lead">把質體送進勝任細胞（competent cells），再用含抗生素的培養盤挑出成功轉形的菌落。</p>
+  <dl class="meta">
+    <div><dt>難度</dt><dd><span class="level" title="難度 2：需要練習" aria-label="難度 2／3"><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span> 需要練習</dd></div>
+    <div><dt>耗時</dt><dd>約 2 小時＋隔夜培養</dd></div>
+    <div><dt>更新</dt><dd><time datetime="2026-11-30">2026-11-30</time></dd></div>
+  </dl>
+</header>
+<div class="sop-layout">
+<aside class="toc" aria-label="本頁目錄"><p>本頁目錄</p><ol><li><a href="#purpose">目的與原理</a></li><li><a href="#safety">安全注意</a></li><li><a href="#equipment">器材</a></li><li><a href="#reagents">試劑與用量</a></li><li><a href="#steps">步驟</a></li><li><a href="#tip">學長提醒</a></li><li><a href="#trouble">常見問題</a></li><li><a href="#refs">參考資料</a></li></ol></aside>
+<article class="sop" data-sop="heat-shock-transformation">
+  <section id="purpose"><h2>目的與原理</h2><p><strong>目的</strong>　將質體 DNA 以熱休克方式轉形進化學勝任大腸桿菌，並在含抗生素的 LB 培養盤上篩選轉形株。</p><p><strong>原理</strong>　化學勝任細胞的細胞膜經過處理，讓 DNA 比較容易附著。冰上靜置後短暫加熱到 42 °C，造成膜的通透性瞬間改變，質體因此進入細胞。之後在 SOC 中恢復生長、表現抗藥基因，再塗到含抗生素的培養盤上，只有帶質體的細菌能長成菌落。</p></section>
+  <section id="safety"><h2>安全注意</h2><ul class="callouts"><li class="callout callout-caution"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>注意</strong>大腸桿菌與用過的培養盤、tip 要高壓滅菌後才能丟棄，不可直接丟一般垃圾。</div></li><li class="callout callout-caution"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>注意</strong>用酒精燈或塗菌棒沾酒精時，酒精瓶要遠離火焰。</div></li><li class="callout callout-info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.8v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>提醒</strong>操作前後用 70% 酒精擦拭桌面，並保持無菌操作。</div></li></ul></section>
+  <section id="equipment"><h2>器材</h2><ul class="cols"><li>冰盒</li><li>42 °C 水浴槽</li><li>計時器</li><li>37 °C 恆溫震盪培養箱</li><li>37 °C 培養箱</li><li>塗菌棒或玻璃珠</li><li>微量吸管</li></ul></section>
+  <section id="reagents"><h2>試劑與用量</h2><div class="scaler" data-base="1" data-excess="0" data-unit="管">
+  <label for="scaleInput">轉形管數</label>
+  <div class="stepper">
+    <button type="button" data-step="-1" aria-label="減少">−</button>
+    <input id="scaleInput" type="number" inputmode="decimal" value="2" min="1" max="24" step="1">
+    <button type="button" data-step="1" aria-label="增加">＋</button>
+  </div>
+  <span class="unit">管</span>
+  <p class="hint">配方原本以 1 管 計算，改份數後「本次用量」會自動換算。</p>
+</div>
+<div class="table-wrap">
+<table class="reagents">
+  <thead><tr><th scope="col">試劑</th><th scope="col">原液</th><th scope="col">最終濃度</th><th scope="col" class="num">配方（1 管）</th><th scope="col" class="num">本次用量</th></tr></thead>
+  <tbody>
+  <tr data-amount="50" data-unit="µL" data-mode="add"><th scope="row">化學勝任大腸桿菌<span class="note">存放 −80 °C，只能解凍一次</span></th><td data-label="原液">—</td><td data-label="最終濃度">—</td><td class="num" data-label="配方">50 µL</td><td class="num now" data-label="本次用量">100 µL</td></tr><tr data-amount="1" data-unit="µL" data-mode="fixed"><th scope="row">質體 DNA<span class="note">體積 1–5 µL；陽性對照可用 pUC19</span></th><td data-label="原液">—</td><td data-label="最終濃度">1 pg–100 ng</td><td class="num" data-label="配方">1 µL／每管</td><td class="num now" data-label="本次用量">每管另加 1 µL</td></tr><tr data-amount="950" data-unit="µL" data-mode="add"><th scope="row">SOC 培養基<span class="note">室溫</span></th><td data-label="原液">—</td><td data-label="最終濃度">—</td><td class="num" data-label="配方">950 µL</td><td class="num now" data-label="本次用量">1900 µL</td></tr><tr data-amount="1" data-unit="盤" data-mode="add"><th scope="row">含抗生素的 LB 培養盤<span class="note">抗生素要對應質體上的抗藥基因</span></th><td data-label="原液">—</td><td data-label="最終濃度">—</td><td class="num" data-label="配方">1 盤</td><td class="num now" data-label="本次用量">2 盤</td></tr>
+  </tbody>
+  
+</table>
+</div></section>
+  <section id="steps"><h2>步驟</h2>
+    <p class="hint">做完一步就勾一步，勾選狀態只存在你自己的瀏覽器。<button type="button" class="link-btn" id="resetSteps">全部取消勾選</button></p>
+    <ol class="steps"><li class="step"><label><input type="checkbox" data-step-index="1"><span class="step-no">1</span><span class="step-body"><span class="step-text">把勝任細胞從 −80 °C 取出，放在冰上解凍。</span><span class="time">10 分鐘</span><p class="step-tip">同時把培養盤拿出來回溫到 37 °C。</p></span></label></li><li class="step"><label><input type="checkbox" data-step-index="2"><span class="step-no">2</span><span class="step-body"><span class="step-text">加入 1–5 µL 質體 DNA，用手指輕彈管壁 4–5 次混勻。</span><p class="step-tip">不要用 vortex，也不要用吸管吸放。</p></span></label></li><li class="step"><label><input type="checkbox" data-step-index="3"><span class="step-no">3</span><span class="step-body"><span class="step-text">放回冰上靜置。</span><span class="time">30 分鐘</span></span></label></li><li class="step"><label><input type="checkbox" data-step-index="4"><span class="step-no">4</span><span class="step-body"><span class="step-text">放入 42 °C 水浴熱休克，時間到立刻取出。</span><span class="time">30 秒</span><p class="step-tip">計時器先設好再放管子。</p></span></label></li><li class="step"><label><input type="checkbox" data-step-index="5"><span class="step-no">5</span><span class="step-body"><span class="step-text">立刻放回冰上。</span><span class="time">5 分鐘</span></span></label></li><li class="step"><label><input type="checkbox" data-step-index="6"><span class="step-no">6</span><span class="step-body"><span class="step-text">加入 950 µL 室溫 SOC 培養基。</span></span></label></li><li class="step"><label><input type="checkbox" data-step-index="7"><span class="step-no">7</span><span class="step-body"><span class="step-text">放入 37 °C 震盪培養（250 rpm），讓細菌恢復並表現抗藥基因。</span><span class="time">60 分鐘</span></span></label></li><li class="step"><label><input type="checkbox" data-step-index="8"><span class="step-no">8</span><span class="step-body"><span class="step-text">混勻後取 50–100 µL 塗在含抗生素的 LB 培養盤上。</span></span></label></li><li class="step"><label><input type="checkbox" data-step-index="9"><span class="step-no">9</span><span class="step-body"><span class="step-text">培養盤倒置放入 37 °C 培養箱過夜。</span><span class="time">隔夜（約 16 小時）</span><p class="step-tip">倒置可以避免水滴落在菌落上。</p></span></label></li></ol>
+  </section>
+  <section id="tip"><h2>學長提醒</h2><blockquote class="senior"><p>熱休克 30 秒就是 30 秒，計時器先設好，不要邊滑手機邊數。勝任細胞從 −80 °C 拿出來之後就一路待在冰上，退冰再冰回去效率會掉很多。</p><footer>— 阿哲學長</footer></blockquote></section>
+  <section id="trouble"><h2>常見問題</h2><div class="table-wrap"><table class="trouble"><thead><tr><th scope="col">問題</th><th scope="col">可能原因</th><th scope="col">解決方法</th></tr></thead><tbody><tr><th scope="row">培養盤上完全沒有菌落</th><td>抗生素用錯、勝任細胞效率差，或熱休克溫度、時間不對</td><td>同時做一管陽性對照（例如 pUC19）判斷是細胞還是 DNA 的問題；確認水浴是 42 °C。</td></tr><tr><th scope="row">長滿一整片菌（lawn）</th><td>培養盤沒有抗生素或抗生素失效</td><td>確認倒盤時有加抗生素，且加入時培養基不要太燙；換新的培養盤。</td></tr><tr><th scope="row">大菌落旁邊有很多小菌落</th><td>衛星菌落，常見於 ampicillin 培養盤培養太久</td><td>培養不要超過約 16 小時；挑大的、單獨分開的菌落。</td></tr></tbody></table></div></section>
+  <section id="refs"><h2>參考資料</h2><ul class="refs"><li>New England Biolabs. High Efficiency Transformation Protocol（NEB 5-alpha Competent E. coli, C2987）</li></ul>
+    <p class="edit">這一頁由 <a href="https://github.com/tcw-dev01/genai-hw9-lab-sop/blob/main/content/protocols/heat-shock-transformation.json"><code>content/protocols/heat-shock-transformation.json</code></a> 產生。</p></section>
+</article>
+</div>
+<section class="related" aria-labelledby="h-related"><h2 id="h-related">相關 SOP</h2><div class="grid"><article class="card" data-category="buffer" data-search="lb 培養基與抗生素培養盤配製 培養大腸桿菌最常用的培養基。抗生素一定要等培養基放涼到約 55 °c 才加。 lb 培養基 agar ampicillin 培養盤 溶液配製">
+  <div class="card-top"><span class="chip cat-buffer">溶液配製</span><span class="badge badge-danger"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>危險</span></div>
+  <h3><a href="../protocols/lb-medium.html">LB 培養基與抗生素培養盤配製</a></h3>
+  <p>培養大腸桿菌最常用的培養基。抗生素一定要等培養基放涼到約 55 °C 才加。</p>
+  <div class="card-meta"><span class="level" title="難度 1：入門" aria-label="難度 1／3"><span class="dot on"></span><span class="dot"></span><span class="dot"></span></span><span>配製 30 分鐘＋滅菌與放涼約 1.5 小時</span></div>
+</article></div></section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p>阿哲學長的實驗室手冊・內容依實驗室常見做法整理，實際操作請以所屬實驗室規定與試劑說明書為準。</p>
+    <p><a href="https://github.com/tcw-dev01/genai-hw9-lab-sop">GitHub 原始碼</a>・本站由 <code>tools/build.py</code> 依 <code>content/</code> 產生</p>
+  </div>
+</footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
