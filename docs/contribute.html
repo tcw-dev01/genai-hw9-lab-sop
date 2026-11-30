@@ -24,11 +24,11 @@
 <article class="sop prose">
 <section><h2>五個步驟</h2>
 <ol class="flow">
-  <li><strong>建立草稿</strong><code>python tools/new.py &lt;id&gt; "&lt;標題&gt;" &lt;分類&gt;</code></li>
-  <li><strong>填內容</strong>把草稿裡所有 <code>TODO</code> 換成真的內容，數字要有參考資料</li>
-  <li><strong>檢查</strong><code>python tools/check.py</code>，必須 0 FAIL</li>
-  <li><strong>產生網頁</strong><code>python tools/build.py</code>，再跑一次 check 確認 docs/ 是最新的</li>
-  <li><strong>紀錄與上傳</strong>在 <code>CHANGELOG.md</code> 加一行，commit 後 push，GitHub Pages 自動更新</li>
+  <li><strong>建立草稿</strong><span><code>python tools/new.py &lt;id&gt; "&lt;標題&gt;" &lt;分類&gt;</code></span></li>
+  <li><strong>填內容</strong><span>把草稿裡所有 <code>TODO</code> 換成真的內容，數字要有參考資料</span></li>
+  <li><strong>檢查</strong><span><code>python tools/check.py</code>，必須 0 FAIL</span></li>
+  <li><strong>產生網頁</strong><span><code>python tools/build.py</code>，再跑一次 check 確認 <code>docs/</code> 是最新的</span></li>
+  <li><strong>紀錄與上傳</strong><span>在 <code>CHANGELOG.md</code> 加一行，commit 後 push，GitHub Pages 自動更新</span></li>
 </ol></section>
 <section><h2>分類</h2><ul class="plain"><li><span class="chip cat-buffer">溶液配製</span> <code>buffer</code>：緩衝液、母液、儲存液的配方與配製流程</li><li><span class="chip cat-molecular">分子生物</span> <code>molecular</code>：DNA 擴增、電泳等核酸操作</li><li><span class="chip cat-micro">微生物</span> <code>micro</code>：大腸桿菌培養、轉形等微生物操作</li></ul><p>要新增分類：在 <code>content/site.json</code> 加一筆，並在 <code>src/style.css</code> 加對應的 <code>--cat-&lt;id&gt;</code> 顏色（check.py 會檢查）。</p></section>
 <section><h2>安全等級</h2><ul class="callouts compact"><li class="callout callout-info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.8v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>提醒</strong><code>info</code></div></li><li class="callout callout-caution"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>注意</strong><code>caution</code></div></li><li class="callout callout-danger"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><div><strong>危險</strong><code>danger</code></div></li></ul><p><code>danger</code> 是會受傷的事（腐蝕、高溫、UV、高壓電）；<code>caution</code> 是會讓實驗失敗或造成汙染的事；<code>info</code> 是好習慣。</p></section>

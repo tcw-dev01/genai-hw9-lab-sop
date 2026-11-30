@@ -317,11 +317,11 @@ def render_contribute(site):
 <article class="sop prose">
 <section><h2>五個步驟</h2>
 <ol class="flow">
-  <li><strong>建立草稿</strong><code>python tools/new.py &lt;id&gt; "&lt;標題&gt;" &lt;分類&gt;</code></li>
-  <li><strong>填內容</strong>把草稿裡所有 <code>TODO</code> 換成真的內容，數字要有參考資料</li>
-  <li><strong>檢查</strong><code>python tools/check.py</code>，必須 0 FAIL</li>
-  <li><strong>產生網頁</strong><code>python tools/build.py</code>，再跑一次 check 確認 docs/ 是最新的</li>
-  <li><strong>紀錄與上傳</strong>在 <code>CHANGELOG.md</code> 加一行，commit 後 push，GitHub Pages 自動更新</li>
+  <li><strong>建立草稿</strong><span><code>python tools/new.py &lt;id&gt; "&lt;標題&gt;" &lt;分類&gt;</code></span></li>
+  <li><strong>填內容</strong><span>把草稿裡所有 <code>TODO</code> 換成真的內容，數字要有參考資料</span></li>
+  <li><strong>檢查</strong><span><code>python tools/check.py</code>，必須 0 FAIL</span></li>
+  <li><strong>產生網頁</strong><span><code>python tools/build.py</code>，再跑一次 check 確認 <code>docs/</code> 是最新的</span></li>
+  <li><strong>紀錄與上傳</strong><span>在 <code>CHANGELOG.md</code> 加一行，commit 後 push，GitHub Pages 自動更新</span></li>
 </ol></section>
 <section><h2>分類</h2><ul class="plain">{cats}</ul><p>要新增分類：在 <code>content/site.json</code> 加一筆，並在 <code>src/style.css</code> 加對應的 <code>--cat-&lt;id&gt;</code> 顏色（check.py 會檢查）。</p></section>
 <section><h2>安全等級</h2><ul class="callouts compact">{safety}</ul><p><code>danger</code> 是會受傷的事（腐蝕、高溫、UV、高壓電）；<code>caution</code> 是會讓實驗失敗或造成汙染的事；<code>info</code> 是好習慣。</p></section>

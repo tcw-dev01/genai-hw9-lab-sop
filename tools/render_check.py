@@ -36,6 +36,16 @@ with sync_playwright() as pw:
             pg.wait_for_timeout(150)
             if pg.evaluate("document.documentElement.scrollWidth > window.innerWidth + 1"):
                 errors.append(f"{name} {rel}: 頁面水平捲動")
+            # 文字被擠成直排（例如 grid 把文字放進很窄的欄）：寬度很窄但高度很高的文字元素
+            squeezed = pg.evaluate("""[...document.querySelectorAll('main *')].filter(el => {
+                if (el.closest('svg')) return false;
+                const hasText = [...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 1);
+                if (!hasText) return false;
+                const r = el.getBoundingClientRect();
+                return r.width > 0 && r.width < 48 && r.height > 70;
+            }).map(el => el.tagName + ':' + el.textContent.trim().slice(0, 12))""")
+            for s in squeezed:
+                errors.append(f"{name} {rel}: 文字被擠成直排 {s}")
             if out:
                 pg.screenshot(path=str(out / f"{name}_{rel.replace('/', '_')}.png"), full_page=True)
             pg.close()

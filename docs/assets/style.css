@@ -193,6 +193,7 @@ tfoot th, tfoot td { border-top: 2px solid var(--line); border-bottom: 0; backgr
 .reagents { min-width: 620px; }
 .trouble { min-width: 560px; }
 .schema { min-width: 560px; }
+.schema td:not(:last-child) { white-space: nowrap; }
 
 /* 步驟 */
 .steps { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: 2px; }
@@ -222,7 +223,8 @@ tfoot th, tfoot td { border-top: 2px solid var(--line); border-bottom: 0; backgr
 .flow { counter-reset: f; list-style: none; padding: 0 !important; display: grid; gap: 10px; }
 .flow li { counter-increment: f; display: grid; grid-template-columns: 32px 1fr; column-gap: 12px; }
 .flow li::before { content: counter(f); grid-row: span 2; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-weight: 700; }
-.flow code { justify-self: start; }
+.flow li > * { grid-column: 2; min-width: 0; }
+.flow li > span { color: var(--ink-2); }
 .schema + .table-wrap, .table-wrap + .table-wrap { margin-top: 12px; }
 .prose .table-wrap { margin-bottom: 12px; }
 
